@@ -1,0 +1,68 @@
+# Kazari
+
+A web app for planning a photo exhibition wall at true scale, all the way to a hanging guide you can use as-is on installation day. ("Kazari" means "decoration" or "display" in Japanese.)
+
+> This repository is a showcase. It contains no source code.
+
+[日本語](README.ja.md)
+
+## The problem
+
+- Hanging a photo show means calculating positions, copying numbers onto paper, and re-measuring on site, again and again.
+- When someone else does the hanging, the intended positions are hard to communicate.
+- Kazari lets you arrange the wall and the works at true scale, then produces a guide that tells you exactly where each hook goes. The plan and the installation-day work come from one set of data.
+
+Who it's for: photographers holding solo or group shows, and the people who help them hang. The author used it to prepare their own exhibition and turned the manual steps into features.
+
+## What it does
+
+- True-scale walls and works: wall width and height, an eye-level line, framing with print, mat and frame set separately, mounting type (framed, panel, or direct), standard print sizes, mm or cm units, and your own photos.
+- The venue: multiple walls (tabs or side by side), doors, windows and pillars, a human silhouette for scale, and wall color. A photo of the real wall can be straightened by marking its four corners and used as the wall background.
+- Arranging: snapping and guides, rulers, align and distribute, fixed spacing, grouped works, a holding tray for unplaced works, auto-layout (single row, two rows, grid), and a "tidy numbers" tool that rounds a hand-made layout to clean measurements. It shows a before-and-after table first, and can be undone.
+- Checking how it looks: lighting simulation (spotlights and ceiling lights), whether a work can be seen whole from the available viewing distance, hints on the wall's visual balance, color and gaze, a layout check, a presentation mode, and side-by-side comparison of plan A and plan B.
+- Output for installation day:
+  - Two kinds of hanging guide: a drawing-only version to send to helpers, and a detailed version for hanging it yourself
+  - Hook positions, a shopping list, and caption labels printed at actual size
+  - Images and PDFs that read well on a phone or in a messaging app
+  - Install navigator: shows one work at a time on a phone and records what has been hung
+  - A visitor handout and a CSV list of works
+- AI (optional): with the user's own API key, it can suggest layouts, give a critique, suggest lighting, draft captions and propose exhibition titles. The key stays in the browser, and photos are never sent.
+
+## How it works
+
+- Runs entirely in the browser with no external libraries. Works offline.
+- The screen, PNG export and printable PDF are all drawn directly on Canvas.
+- The perspective correction for wall photos is implemented from scratch.
+- Color and brightness analysis of photos happens on the device only.
+- Data is saved in the browser and can be exported and imported as JSON.
+- Self-diagnosis: 51 checks, run automatically with GitHub Actions on every change.
+- A public version is served on the web.
+
+## Design decisions
+
+- True-scale accuracy comes first. The numbers on screen, in images and in print must never disagree.
+- Give the wall and the works as much screen as possible. Tool panels float and appear only when something is selected.
+- Warnings are guidance, never automatic changes. "Too large to see whole" is flagged, but "too small" is not, because people can always step closer.
+- Keep the number of measurements small and the numbers round, so nobody has to calculate on the day.
+- Personal photos never leave the device.
+
+## Status (December 2026)
+
+- The public version is the November 19, 2026 build.
+- Used for real in preparing the author's exhibition.
+- Remaining: confirming the guide-type choice, image export and "tidy numbers" on a phone and a tablet.
+
+## Demo
+
+(Video 1: from arranging works to producing the hanging guide, 30 to 60 seconds)
+(Image 1: the full wall layout)
+(Image 2: lighting simulation and presentation mode)
+(Image 3: the drawing-only guide for helpers)
+(Image 4: the install navigator on a phone)
+(Image 5: straightening a venue photo into a wall)
+
+## Plans with Grok (planned, not built yet)
+
+1. Detect wall corners and fixtures such as doors and outlets from a venue photo, and pre-fill the wall (Grok image understanding). Because the app currently never sends photos out, this would run only when the user opts in.
+2. Let users choose the AI provider, so layout suggestions, critiques and caption drafts can also come from Grok. Today only the Claude API is supported.
+3. Draft an announcement post for X from the arrangement and the work titles. [Unverified: I have not checked what Grok's X integration can do.]
