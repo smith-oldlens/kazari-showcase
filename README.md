@@ -26,7 +26,7 @@ Who it's for: photographers holding solo or group shows, and the people who help
   - Images and PDFs that read well on a phone or in a messaging app
   - Install navigator: shows one work at a time on a phone and records what has been hung
   - A visitor handout and a CSV list of works
-- AI (optional): with the user's own API key, it can suggest layouts, give a critique, suggest lighting, draft captions and propose exhibition titles. The key stays in the browser, and photos are never sent.
+- AI (optional): with the user's own API key for Claude (Anthropic) or Grok (xAI), it can suggest layouts, give a critique, suggest lighting, draft captions and propose exhibition titles. The key stays in the browser, and photos are never sent.
 
 ## How it works
 
@@ -48,7 +48,7 @@ Who it's for: photographers holding solo or group shows, and the people who help
 
 ## Status (December 2026)
 
-- The public version is the November 19, 2026 build.
+- The public version is the November 19, 2026 build. The Grok provider was added in December 2026 and goes into the public build next.
 - Used for real in preparing the author's exhibition.
 - Remaining: confirming the guide-type choice, image export and "tidy numbers" on a phone and a tablet.
 
@@ -72,8 +72,15 @@ The install navigator on a phone
 
 ![Install navigator](images/04-install-navigator.png)
 
-## Plans with Grok (planned, not built yet)
+The AI panel with Grok (xAI) selected as the provider
+
+![AI panel with Grok](images/05-ai-grok.png)
+
+## Grok in Kazari
+
+Built (December 2026): Grok (xAI) can be chosen as the AI provider. Layout suggestions, critiques, lighting plans, caption drafts and exhibition titles all run on Grok through the xAI API, with structured JSON output. The key is the user's own and stays in the browser; photos are never sent.
+
+Planned, not built yet:
 
 1. Detect wall corners and fixtures such as doors and outlets from a venue photo, and pre-fill the wall (Grok image understanding). Because the app currently never sends photos out, this would run only when the user opts in.
-2. Let users choose the AI provider, so layout suggestions, critiques and caption drafts can also come from Grok. Today only the Claude API is supported.
-3. Draft an announcement post for X from the arrangement and the work titles. [Unverified: I have not checked what Grok's X integration can do.]
+2. Draft an announcement post for X from the arrangement and the work titles. The author reviews it and posts it themselves.
