@@ -54,12 +54,23 @@ Who it's for: photographers holding solo or group shows, and the people who help
 
 ## Demo
 
-(Video 1: from arranging works to producing the hanging guide, 30 to 60 seconds)
-(Image 1: the full wall layout)
-(Image 2: lighting simulation and presentation mode)
-(Image 3: the drawing-only guide for helpers)
-(Image 4: the install navigator on a phone)
-(Image 5: straightening a venue photo into a wall)
+The works shown are sample landscapes; the exhibition is a placeholder.
+
+The full wall layout, with lighting on each work
+
+![Wall layout](images/01-wall-layout.png)
+
+Presentation mode
+
+![Presentation mode](images/02-presentation.png)
+
+The drawing-only guide for helpers
+
+![Hanging guide](images/03-hanging-guide.png)
+
+The install navigator on a phone
+
+![Install navigator](images/04-install-navigator.png)
 
 ## Plans with Grok (planned, not built yet)
 
