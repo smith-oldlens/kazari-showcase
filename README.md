@@ -78,7 +78,7 @@ The AI panel with Grok (xAI) selected as the provider
 
 ## Grok in Kazari
 
-Built (December 2026): Grok (xAI) can be chosen as the AI provider. Layout suggestions, critiques, lighting plans, caption drafts and exhibition titles all run on Grok through the xAI API, with structured JSON output. The key is the user's own and stays in the browser; photos are never sent.
+Built (December 2026): Grok (xAI) can be chosen as the AI provider. Layout suggestions, critiques, lighting plans, caption drafts and exhibition titles are wired to Grok through the xAI API, with structured JSON output. The connection is tested up to the xAI API (the request reaches the API from the browser and gets its response); a full run with a live key is next. The key is the user's own and stays in the browser; photos are never sent.
 
 Planned, not built yet:
 
